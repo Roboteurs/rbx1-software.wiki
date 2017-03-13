@@ -6,7 +6,7 @@ GOTO 1PICKLIFT
 GOTO 1PICK
 GRIPPER CLOSE
 SLEEP 1
-'''
+```
 In the above basic program the robot moves to separate points one after the other. There is no delay between point interpolation. All current commands that exist are shown above. All commands must be caps, sorry. 
 
 | Command | Function |
