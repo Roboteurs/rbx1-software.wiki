@@ -2,6 +2,11 @@ Welcome to the RXB1 Software
 Check out the links at the side for details
 
 In order to use this software you must first have the [SlushEngine Libraries](https://github.com/Roboteurs/slushengine) installed. 
+* [Controller Usage](https://github.com/Roboteurs/rbx1-software/wiki/Controller-Usage)
+* [Creating Points](https://github.com/Roboteurs/rbx1-software/wiki/Creating-and-Moving-to-Points)
+* [Scripting the Robot](https://github.com/Roboteurs/rbx1-software/wiki/Scripting-the-Robot)
+* [Create your own function](https://github.com/Roboteurs/rbx1-software/wiki/Creating-your-own-functions)
+* [Features to be added](https://github.com/Roboteurs/rbx1-software/wiki/Features-to-be-Added)
 # Running The Robot
 Start the robot program by doing the following
 ```sh
