@@ -15,7 +15,7 @@ In the above basic program the robot moves to separate points one after the othe
 | GOTO | Goes to a point defined in point file |
 | GRIPPER | Opens or closes the gripper|
 
-#Running a Script
+# Running a Script
 robot.py will look for a script in the examples folder named run.rbt. This file is where your script should be written. Also located in this directory there should be a file named points.ini. This file contains points that you have created in the past using the joystick.
 
 * Pressing Y will run the program examples/run.rbt
